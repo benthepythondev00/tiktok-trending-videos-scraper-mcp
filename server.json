@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/tiktok-trending-videos-scraper",
+  "title": "TikTok Trending Videos Scraper - Explore by Country, No Login",
+  "description": "Fetch trending TikTok videos from the Explore feed of any country and 21 categories without login or cookies: views, likes, comments, shares, saves, engagement rate, hashtags, sound, and creator followers.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/tiktok-trending-videos-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/tiktok-trending-videos-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/tiktok-trending-videos-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

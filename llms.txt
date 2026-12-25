@@ -1,0 +1,20 @@
+# TikTok Trending Videos Scraper MCP Wrapper Kit (MIT)
+
+> Zero-dependency Node.js and Python MCP stdio server plus hosted Apify MCP configs for benthepythondev/tiktok-trending-videos-scraper (TikTok Explore feed by country and 21 categories, no login or cookies required).
+
+## Key links
+- [Apify Actor](https://apify.com/benthepythondev/tiktok-trending-videos-scraper): Live store page, input schema, and pay-per-event pricing ($3.00 per 1,000 videos on Free, $2.55 on Business/Gold+).
+- [Hosted Apify MCP Endpoint](https://mcp.apify.com/?actors=benthepythondev/tiktok-trending-videos-scraper): Streamable HTTP MCP endpoint authenticated with Apify OAuth or Bearer APIFY_TOKEN.
+- [GitHub Repository](https://github.com/benthepythondev00/tiktok-trending-videos-scraper-mcp): MIT-licensed Node.js (`src/server.mjs`) and Python (`python/tiktok_trending_mcp.py`) MCP stdio servers.
+- [n8n & Make.com Workflow Templates](https://github.com/benthepythondev00/tiktok-trending-videos-scraper-n8n-make-templates): Companion automation blueprints for daily country trend alerts, viral breakout filtering, and sound/hashtag digests.
+
+## Tools exposed
+- `get_tiktok_trending_videos`: Fetch live TikTok Explore trending videos for 1 to 20 country codes and 21 categories (up to 2,000 videos per feed).
+- `find_viral_tiktok_videos`: Filter and rank breakout viral videos by minimum play count, minimum engagement rate, ad exclusion, optional max creator followers, and hashtag.
+- `discover_trending_sounds_and_hashtags`: Aggregate recurring sounds, hashtags, and creators across fetched Explore feeds with video counts and total plays.
+- `compare_country_tiktok_trends`: Compare trending video velocity, engagement rates, and overlapping sounds or hashtags across 2+ countries.
+
+## Facts verified 2026-12-25
+- Actor ID: `xTi66Hd6ZkCF0wIO2` (`benthepythondev/tiktok-trending-videos-scraper`, build `1.0.16`, 542 total runs, 176/176 succeeded in last 30 days).
+- Live sample dataset: run `mJBMW115v2ZUqyFo5`, dataset `Sb0OUgpkibl9FUOuL` (5 US Comedy Explore videos committed in `examples/live-sample-videos.json`).
+- No TikTok login, cookies, or Creative Center session required.
