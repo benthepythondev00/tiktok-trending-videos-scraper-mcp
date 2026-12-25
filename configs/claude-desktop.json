@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "tiktok-trending-videos-scraper": {
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/TO/tiktok-trending-videos-scraper-mcp/src/server.mjs"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
